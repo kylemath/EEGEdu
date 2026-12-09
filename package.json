@@ -15,7 +15,7 @@
     "firebase-tools": "^7.9.0",
     "handlebars": "^4.3.0",
     "ml5": "^0.4.3",
-    "muse-js": "https://github.com/kylemath/muse-js.git",
+    "muse-js": "https://github.com/kylemath/muse-js.git#aff527c84f9bfb1f2bb2cc283784933e6c57542e",
     "p5": "^0.10.2",
     "p5.js-widget": "https://github.com/toolness/p5.js-widget.git",
     "prettier": "^1.19.1",

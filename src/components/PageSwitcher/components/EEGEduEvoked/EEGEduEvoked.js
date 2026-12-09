@@ -26,7 +26,7 @@ import sketchEvoked from './sketchEvoked'
 
 export function getSettings () {
   return {
-    cutOffLow: 2,
+    cutOffLow: 0.1,
     cutOffHigh: 20,
     interval: 1,
     srate: 256,
@@ -210,7 +210,7 @@ export function renderRecord(recordPopChange, recordPop, status, Settings, setSe
          <RangeSlider 
           disabled={status === generalTranslations.connect} 
           min={2}
-          max={180}
+          max={300}
           label={'Recording Length: ' + Settings.secondsToSave + ' Seconds'} 
           value={Settings.secondsToSave} 
           onChange={handleSecondsToSaveRangeSliderChange} 

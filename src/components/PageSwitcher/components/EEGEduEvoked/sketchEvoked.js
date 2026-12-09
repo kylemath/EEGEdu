@@ -29,9 +29,6 @@ export default function sketchEvoked (p) {
   };
 
   p.draw = function () {
-    if (p.keyIsPressed === true) {
-      window.responseMarker = p.keyCode;
-    }
     p.background(255);
     x = x+1;
     ellapsedTime = p.millis()-startTime;
